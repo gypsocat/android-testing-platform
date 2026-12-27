@@ -1,0 +1,169 @@
+{
+  "package": "com.scatl.uestcbbs",
+  "device": "emulator-5554",
+  "algorithm": "dfs",
+  "events": [
+    {
+      "before": "f752cd42a5db11e6",
+      "action": {
+        "kind": "click",
+        "selector": {
+          "className": "android.widget.RelativeLayout",
+          "resourceId": "home_main_search_layout"
+        },
+        "coordinates": [
+          720,
+          256
+        ],
+        "text": null
+      },
+      "after": "01886f08818dd879"
+    },
+    {
+      "before": "01886f08818dd879",
+      "action": {
+        "kind": "click",
+        "selector": {
+          "className": "android.widget.ImageButton"
+        },
+        "coordinates": [
+          98,
+          256
+        ],
+        "text": null
+      },
+      "after": "47c156fc5f98ae9d"
+    },
+    {
+      "before": "47c156fc5f98ae9d",
+      "action": {
+        "kind": "click",
+        "selector": {
+          "className": "android.widget.RelativeLayout",
+          "resourceId": "home_main_search_layout"
+        },
+        "coordinates": [
+          720,
+          256
+        ],
+        "text": null
+      },
+      "after": "ff4181b6cf40d15f"
+    },
+    {
+      "before": "ff4181b6cf40d15f",
+      "action": {
+        "kind": "click",
+        "selector": {
+          "className": "android.widget.ImageButton"
+        },
+        "coordinates": [
+          98,
+          256
+        ],
+        "text": null
+      },
+      "after": "b9696bb960341de0"
+    },
+    {
+      "before": "b9696bb960341de0",
+      "action": {
+        "kind": "click",
+        "selector": {
+          "className": "android.widget.RelativeLayout",
+          "resourceId": "home_main_search_layout"
+        },
+        "coordinates": [
+          720,
+          256
+        ],
+        "text": null
+      },
+      "after": "ff4181b6cf40d15f"
+    },
+    {
+      "before": "ff4181b6cf40d15f",
+      "action": {
+        "kind": "click",
+        "selector": {
+          "className": "android.widget.RadioButton",
+          "resourceId": "btn_by_post",
+          "text": "帖子"
+        },
+        "coordinates": [
+          579,
+          470
+        ],
+        "text": null
+      },
+      "after": "ff4181b6cf40d15f"
+    },
+    {
+      "before": "ff4181b6cf40d15f",
+      "action": {
+        "kind": "click",
+        "selector": {
+          "className": "android.widget.RadioButton",
+          "resourceId": "btn_by_user",
+          "text": "用户"
+        },
+        "coordinates": [
+          860,
+          470
+        ],
+        "text": null
+      },
+      "after": "ff4181b6cf40d15f"
+    },
+    {
+      "before": "ff4181b6cf40d15f",
+      "action": {
+        "kind": "input",
+        "selector": {
+          "className": "android.widget.EditText",
+          "resourceId": "edittext",
+          "text": "输入id或关键字(以空格分开)"
+        },
+        "coordinates": [
+          720,
+          662
+        ],
+        "text": "codex-test"
+      },
+      "after": "07b9726f11f28aee"
+    },
+    {
+      "before": "07b9726f11f28aee",
+      "action": {
+        "kind": "click",
+        "selector": {
+          "className": "android.widget.ImageButton"
+        },
+        "coordinates": [
+          98,
+          256
+        ],
+        "text": null
+      },
+      "after": "e4cb4310aa9ff087"
+    },
+    {
+      "before": "e4cb4310aa9ff087",
+      "action": {
+        "kind": "click",
+        "selector": {
+          "className": "android.widget.RelativeLayout",
+          "resourceId": "home_main_search_layout"
+        },
+        "coordinates": [
+          720,
+          256
+        ],
+        "text": null
+      },
+      "after": "ff4181b6cf40d15f"
+    }
+  ],
+  "steps": 10,
+  "states": 7
+}

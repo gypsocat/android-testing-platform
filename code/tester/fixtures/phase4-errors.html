@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Phase 4 Error Fixture</title>
+  </head>
+  <body>
+    <h1>Error fixture</h1>
+    <button id="trigger" type="button">Trigger errors</button>
+    <script>
+      fetch("/server-error");
+      fetch("/missing-resource");
+      console.error("fixture console error");
+      setTimeout(() => {
+        throw new Error("fixture javascript error");
+      }, 50);
+      document.querySelector("#trigger").addEventListener("click", () => {
+        console.error("button console error");
+      });
+    </script>
+  </body>
+</html>

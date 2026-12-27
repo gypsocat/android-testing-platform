@@ -1,0 +1,90 @@
+{
+  "package": "com.scatl.uestcbbs",
+  "device": "emulator-5554",
+  "algorithm": "dfs",
+  "events": [
+    {
+      "before": "0196ddb2076e2e4f",
+      "action": {
+        "kind": "click",
+        "selector": {
+          "className": "android.widget.RelativeLayout",
+          "resourceId": "home_main_search_layout"
+        },
+        "coordinates": [
+          720,
+          256
+        ],
+        "text": null
+      },
+      "after": "88fd24c8897f03d7"
+    },
+    {
+      "before": "88fd24c8897f03d7",
+      "action": {
+        "kind": "click",
+        "selector": {
+          "className": "android.widget.ImageButton"
+        },
+        "coordinates": [
+          98,
+          256
+        ],
+        "text": null
+      },
+      "after": "14d749dc18fc8c01"
+    },
+    {
+      "before": "14d749dc18fc8c01",
+      "action": {
+        "kind": "click",
+        "selector": {
+          "className": "android.widget.RelativeLayout",
+          "resourceId": "home_main_search_layout"
+        },
+        "coordinates": [
+          720,
+          256
+        ],
+        "text": null
+      },
+      "after": "88fd24c8897f03d7"
+    },
+    {
+      "before": "88fd24c8897f03d7",
+      "action": {
+        "kind": "click",
+        "selector": {
+          "className": "android.widget.RadioButton",
+          "resourceId": "btn_by_post",
+          "text": "帖子"
+        },
+        "coordinates": [
+          579,
+          470
+        ],
+        "text": null
+      },
+      "after": "88fd24c8897f03d7"
+    },
+    {
+      "before": "88fd24c8897f03d7",
+      "action": {
+        "kind": "click",
+        "selector": {
+          "className": "android.widget.RadioButton",
+          "resourceId": "btn_by_user",
+          "text": "用户"
+        },
+        "coordinates": [
+          860,
+          470
+        ],
+        "text": null
+      },
+      "after": "88fd24c8897f03d7"
+    }
+  ],
+  "steps": 5,
+  "states": 3
+}

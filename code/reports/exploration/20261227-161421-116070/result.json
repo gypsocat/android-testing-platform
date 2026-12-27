@@ -1,0 +1,143 @@
+{
+  "package": "com.scatl.uestcbbs",
+  "device": "emulator-5554",
+  "algorithm": "dfs",
+  "events": [
+    {
+      "before": "5f34ec18f03c62c5",
+      "action": {
+        "kind": "swipe",
+        "selector": {
+          "direction": "up"
+        },
+        "coordinates": null,
+        "text": null
+      },
+      "after": "5f34ec18f03c62c5"
+    },
+    {
+      "before": "5f34ec18f03c62c5",
+      "action": {
+        "kind": "back",
+        "selector": null,
+        "coordinates": null,
+        "text": null
+      },
+      "after": "58d05911ea1df411"
+    },
+    {
+      "before": "58d05911ea1df411",
+      "action": {
+        "kind": "click",
+        "selector": {
+          "className": "android.widget.RelativeLayout",
+          "resourceId": "home_main_search_layout"
+        },
+        "coordinates": [
+          720,
+          256
+        ],
+        "text": null
+      },
+      "after": "5f34ec18f03c62c5"
+    },
+    {
+      "before": "5f34ec18f03c62c5",
+      "action": {
+        "kind": "swipe",
+        "selector": {
+          "direction": "up"
+        },
+        "coordinates": null,
+        "text": null
+      },
+      "after": "5973eff0b7904a62"
+    },
+    {
+      "before": "5973eff0b7904a62",
+      "action": {
+        "kind": "click",
+        "selector": {
+          "className": "android.widget.ImageButton"
+        },
+        "coordinates": [
+          98,
+          256
+        ],
+        "text": null
+      },
+      "after": "b82c284084eb6c91"
+    },
+    {
+      "before": "b82c284084eb6c91",
+      "action": {
+        "kind": "click",
+        "selector": {
+          "className": "android.widget.RelativeLayout",
+          "resourceId": "home_main_search_layout"
+        },
+        "coordinates": [
+          720,
+          256
+        ],
+        "text": null
+      },
+      "after": "776fd623736df5c0"
+    },
+    {
+      "before": "776fd623736df5c0",
+      "action": {
+        "kind": "swipe",
+        "selector": {
+          "direction": "up"
+        },
+        "coordinates": null,
+        "text": null
+      },
+      "after": "776fd623736df5c0"
+    },
+    {
+      "before": "776fd623736df5c0",
+      "action": {
+        "kind": "back",
+        "selector": null,
+        "coordinates": null,
+        "text": null
+      },
+      "after": "ff4181b6cf40d15f"
+    },
+    {
+      "before": "ff4181b6cf40d15f",
+      "action": {
+        "kind": "click",
+        "selector": {
+          "className": "android.widget.ImageButton"
+        },
+        "coordinates": [
+          98,
+          256
+        ],
+        "text": null
+      },
+      "after": "77784877a61cd1f5"
+    },
+    {
+      "before": "77784877a61cd1f5",
+      "action": {
+        "kind": "click",
+        "selector": {
+          "className": "android.widget.RelativeLayout",
+          "resourceId": "home_main_search_layout"
+        },
+        "coordinates": [
+          720,
+          256
+        ],
+        "text": null
+      },
+      "after": "9b2ea3ff550b390c"
+    }
+  ],
+  "steps": 10,
+  "states": 8
+}

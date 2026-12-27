@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Phase 3 Smoke Fixture</title>
+  </head>
+  <body>
+    <main>
+      <h1>Automation fixture</h1>
+      <form>
+        <label>
+          Email
+          <input name="email" type="email" />
+        </label>
+        <label>
+          Accept
+          <input name="accept" type="checkbox" />
+        </label>
+        <label>
+          Plan
+          <select name="plan">
+            <option value="">Choose</option>
+            <option value="pro">Pro</option>
+          </select>
+        </label>
+        <button type="button" id="action-button">Run action</button>
+      </form>
+      <p id="result">Not run</p>
+      <a href="phase3-second.html">Second page</a>
+    </main>
+    <script>
+      document.querySelector("#action-button").addEventListener("click", () => {
+        document.querySelector("#result").textContent = "Action complete";
+      });
+    </script>
+  </body>
+</html>
