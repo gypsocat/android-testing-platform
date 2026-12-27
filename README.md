@@ -23,10 +23,6 @@ Phase 3 已完成 Playwright Chromium 集成和有限范围的页面自动探索
 
 Phase 4 已完成 JavaScript、网络、HTTP 5xx 和页面操作异常收集。
 
-后续阶段按以下顺序推进：
-
-1. Phase 6：已实现远程开源模型 API 集成，需配置有效 API Key 后进行真实模型验证。
-
 Phase 5 已完成 HTML 报告生成和报告访问接口。
 
 ## 本地启动
